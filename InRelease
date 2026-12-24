@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64
+Date: Thu, 24 Dec 2026 06:16:23 +0000
+Label: Cthulhu Git
+Origin: Cthulhu Git
+MD5Sum:
+ e0b6ebe8984209fd782c366de2a1b968             1230 Packages
+ a24a1d249e1ffd541d01e713cbd9d29e              759 Packages.gz
+ 027545d0c7509c4ef255be3fb0ce66cb               98 Release
+SHA1:
+ db25b19a93e42208e910ec703a6f2ef7262e92a0             1230 Packages
+ cbab4a7220066974f860b95c3ae82a877cc81161              759 Packages.gz
+ c49eeeb9bf9054381ef03e98742ec2faa1460d5b               98 Release
+SHA256:
+ 984e6aa7fc6bd73f43666fd4f44c056b06fdc0bf6798f1c59e17c70d77fa8695             1230 Packages
+ 15178aa6bf3b12f978a53954d21dec948122a6e173b2dade863a75eeb8cb9ce2              759 Packages.gz
+ 023d5d99c4c00bdd78be9a1c1ba222d765fb5c2d69db129e6a2e7c1082311bea               98 Release
+SHA512:
+ 408a7b44bcfa68de2e8070a643021fc0c79083bea60b500d0fc28271616111a8c9193ba62fd3c9defd03a29e2558610f75caaf27bef12e7f801dc42c8bff0de1             1230 Packages
+ 0b15681415e5862db53f25d7584d7aa0044aa4a43bf44bdb7c3fc9c70b8b72e2f5a93da304c0025b958a1cd9cc714b344851931687b4ab93d4fba60d38b99105              759 Packages.gz
+ 646da4ee7dd7874a2b9edaa820893a4f2f78094335e75ddc0fd1a7b88fcc3e905a3c8ffd69c547aa2ee2d797a3dc9fc8c12a68f63e5df0373b30901e6625931c               98 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEKkZ+AZhFf1UzCZxrRDewURcNA6MFAmssuLcACgkQRDewURcN
+A6NHBg/+PcSO0rtKRYgt3YvrhI89n+KYCatCvREA8qD1iRBQCdqMiunDEOZTOIch
+ObCovIEgBVzUZiKqNmGaGgVVza7PsNtqxEUP3Fx0BQ0CG25cMhde3pFLYRB7Sl09
+0z60zPNuhNHJShqRS9P+wgC5cqsLvqjxTwbeKy7pYYyPfllqYSvfoJGNp6n8mw1s
+b4mPbUuCzW4UjO77S2HYFv1DRHsKBneVYSqZs8Y3MWdLRz6Cy9Tla8nS0pTgG5Ub
+btDTf5zsaCEMgX3coOMJOBQKeZaA1sTvPHxTF62m6f+8l5aWi9vn/9opeI36i3va
+IbGk2a4KNZgjiKjabNInRbR8V+uhfB3EUld77SeLlI/lHieCwG3kbb5QfxOMLH6l
+RUnrATB7bQAR/XLrFW8rhtjPdwsyiZ38OZzjfqW1Zwr+KnYC1lUVYqkugQVuGMPr
+OQo53x8XbWK+j3slIiY9MQuuv/yAaSZmahdSIkM95Ei5TFuIM25nWwiW9gHR0BUi
+Y3hVhf8qXRiAr88vvtGpUwzS0xNnr8KcPm3/JOA8fhlp7FgeQdhFV2myP12k9Vvi
+JjWrN8kwdC7c4qrcB4fnWbJaGRumieAeDmnOBPxjGcOnquyELWWGFMzQfWCoEE3c
+vCqc6R70OZj/+kY0F7gwcdMN2/7QOzeJxs9/NP2+bXMI/bPEXYc=
+=QSyM
+-----END PGP SIGNATURE-----
