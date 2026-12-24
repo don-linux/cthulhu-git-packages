@@ -20,6 +20,19 @@ have() {
 	command -v "$1" >/dev/null 2>&1
 }
 
+# Package managers need root; running as root does not require sudo.
+can_root() {
+	[ "$(id -u)" -eq 0 ] || have sudo
+}
+
+as_root() {
+	if [ "$(id -u)" -eq 0 ]; then
+		"$@"
+	else
+		sudo "$@"
+	fi
+}
+
 while [ "$#" -gt 0 ]; do
 	case "$1" in
 	--portable) PORTABLE=1 ;;
@@ -125,35 +138,35 @@ linux_arch_and_libc() {
 
 install_apt() {
 	have apt-get || return 1
-	have sudo || return 1
-	sudo mkdir -p /etc/apt/keyrings /etc/apt/sources.list.d
+	can_root || return 1
+	as_root mkdir -p /etc/apt/keyrings /etc/apt/sources.list.d
 	download "$PACKAGES_URL/gpg.key" "$TMPDIR_INSTALL/gpg.key"
-	sudo cp "$TMPDIR_INSTALL/gpg.key" /etc/apt/keyrings/cthulhu-git.asc
-	sudo chmod 644 /etc/apt/keyrings/cthulhu-git.asc
+	as_root cp "$TMPDIR_INSTALL/gpg.key" /etc/apt/keyrings/cthulhu-git.asc
+	as_root chmod 644 /etc/apt/keyrings/cthulhu-git.asc
 	# Flat signed repository: the suite is ./ and Signed-By pins the key.
-	sudo tee /etc/apt/sources.list.d/cthulhu-git.sources >/dev/null <<EOF
+	as_root tee /etc/apt/sources.list.d/cthulhu-git.sources >/dev/null <<EOF
 Types: deb
 URIs: ${PACKAGES_URL}
 Suites: ./
 Signed-By: /etc/apt/keyrings/cthulhu-git.asc
 EOF
-	sudo apt-get update
-	sudo apt-get install -y cthulhu-git
+	as_root apt-get update
+	as_root apt-get install -y cthulhu-git
 }
 
 install_dnf() {
 	have dnf || return 1
-	have sudo || return 1
+	can_root || return 1
 	# The RPM itself is unsigned so its SHA-256 still matches checksums.txt.
 	# dnf verifies the signed repomd.xml, which carries that hash.
 	# dnf 5 looks up repo_gpgcheck keys on disk; a remote gpgkey URL is not
 	# enough for the first metadata fetch.
 	download "$PACKAGES_URL/gpg.key" "$TMPDIR_INSTALL/gpg.key"
-	sudo mkdir -p /etc/pki/rpm-gpg
-	sudo cp "$TMPDIR_INSTALL/gpg.key" /etc/pki/rpm-gpg/RPM-GPG-KEY-cthulhu-git
-	sudo chmod 644 /etc/pki/rpm-gpg/RPM-GPG-KEY-cthulhu-git
-	sudo rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-cthulhu-git
-	sudo tee /etc/yum.repos.d/cthulhu-git.repo >/dev/null <<EOF
+	as_root mkdir -p /etc/pki/rpm-gpg
+	as_root cp "$TMPDIR_INSTALL/gpg.key" /etc/pki/rpm-gpg/RPM-GPG-KEY-cthulhu-git
+	as_root chmod 644 /etc/pki/rpm-gpg/RPM-GPG-KEY-cthulhu-git
+	as_root rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-cthulhu-git
+	as_root tee /etc/yum.repos.d/cthulhu-git.repo >/dev/null <<EOF
 [cthulhu-git]
 name=Cthulhu Git
 baseurl=${PACKAGES_URL}
@@ -162,7 +175,7 @@ repo_gpgcheck=1
 gpgcheck=0
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-cthulhu-git
 EOF
-	sudo dnf install -y cthulhu-git
+	as_root dnf install -y cthulhu-git
 }
 
 install_portable() {
@@ -233,13 +246,13 @@ install_macos() {
 		if [ -w /Applications ]; then
 			rm -rf "$dest"
 		else
-			sudo rm -rf "$dest"
+			as_root rm -rf "$dest"
 		fi
 	fi
 	if [ -w /Applications ]; then
 		ditto "$DMG_MOUNT/Cthulhu Git.app" "$dest"
 	else
-		sudo ditto "$DMG_MOUNT/Cthulhu Git.app" "$dest"
+		as_root ditto "$DMG_MOUNT/Cthulhu Git.app" "$dest"
 	fi
 	hdiutil detach "$DMG_MOUNT"
 	DMG_MOUNT=""
@@ -256,9 +269,9 @@ Darwin)
 Linux)
 	linux_arch_and_libc
 	need_tmpdir
-	if [ "$PORTABLE" -eq 0 ] && have sudo && have apt-get; then
+	if [ "$PORTABLE" -eq 0 ] && can_root && have apt-get; then
 		install_apt
-	elif [ "$PORTABLE" -eq 0 ] && have sudo && have dnf; then
+	elif [ "$PORTABLE" -eq 0 ] && can_root && have dnf; then
 		install_dnf
 	else
 		install_portable
