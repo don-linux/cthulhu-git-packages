@@ -1,21 +1,21 @@
 Package: cthulhu-git
 Architecture: amd64
-Version: 0.0.10-1
+Version: 0.0.11-1
 Priority: optional
 Section: vcs
 Maintainer: Fernando Diaz <194445529+don-linux@users.noreply.github.com>
-Installed-Size: 48641
+Installed-Size: 40764
 Depends: git (>= 1:2.15), libc6 (>= 2.39), libegl1, libwayland-client0, libwayland-egl1, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxkbcommon-x11-0, libxkbcommon0
 Recommends: libvulkan1, libdbus-1-3, xdg-desktop-portal-gtk | xdg-desktop-portal-gnome | xdg-desktop-portal-kde, zenity
-Filename: pool/cthulhu-git_0.0.10_amd64.deb
-Size: 13689056
-MD5sum: 850268fb0bb8bcda27f32b08980c4deb
-SHA1: cb33de78fb9318ca0f1e383876e1119265180edd
-SHA256: becb09d37737879218bf3f7b5ec3122b513486f20d7efa38b813aac83e5734ef
-SHA512: 7655de8ec8fa2e2341e6d41c065421214b448b3a734ba64793018c5987e64b10111c6e4fc4ab2cd1c379fb9101fa4e90aed9c3c2d153145da45580e13a574cd0
+Filename: pool/cthulhu-git_0.0.11_amd64.deb
+Size: 14638024
+MD5sum: e01be31a4df0aec9750fdfc34b1990ad
+SHA1: 20b94f521d691f6b83888ed42af6316aea698557
+SHA256: d142fa42fcdace133b45c21681e9996234476ce17240f6a6e4ceee3632b5b9ca
+SHA512: a972bcd9e313b77c1eaa832c0aa391e32dad57ee956216604290a3f4e7d46b28d416f7da5880a49e1922dbcaa09279142568060177b784aa0d9c1483fb75b30a
 Homepage: https://github.com/don-linux/Cthulhu-Git
 Description: Desktop Git client: opens a repository, shows its history and branches,
- fetches, pulls, switches branches, and has a terminal.
+ commits, fetches, pulls, switches branches, and has a terminal.
  A small desktop Git client that uses the Git installed on the machine. Open a
  repository with the system folder dialog or from the recent list to see its
  current branch, latest commit and commit history.
