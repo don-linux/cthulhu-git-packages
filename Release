@@ -1,20 +1,20 @@
 Architectures: amd64
-Date: Mon, 28 Dec 2026 21:16:21 +0000
+Date: Wed, 30 Dec 2026 04:17:04 +0000
 Label: Cthulhu Git
 Origin: Cthulhu Git
 MD5Sum:
- 28a31e87349c9c172871f2f60820708d             1239 Packages
- b9a28cfdb21b99a99b214c3395c3829b              765 Packages.gz
- 740e92e120c1fc762995040fc1f97257               98 Release
+ 5f7cca234841c03ad5a92cad9090efb7             1239 Packages
+ 5209968329531cd73dd6e2fa21e2ba0e              765 Packages.gz
+ 72fc8ac9ccc6ffda362a21ab1032de5d               98 Release
 SHA1:
- bcd8db1475817dd17b418fbda9462a1c1fdf4b62             1239 Packages
- 710f121a8c1b22eccc002124fcded37ea3fa2210              765 Packages.gz
- 881f52387e2902d2e181641c410f620d3bec4f75               98 Release
+ 55a95b4e2c2d5945fe7346f562d2d627c4e11116             1239 Packages
+ fc54314bd6077e2493bcdf3983ac0440c651ddd8              765 Packages.gz
+ c5be727f94ea4185c39f682556a7e6367b4ac7e1               98 Release
 SHA256:
- 23b11584cc3bb0c19d6cb92933d74fa842fe2ed3c1ab25378b5f8b81f12829ad             1239 Packages
- c78353de835a973a7dbefa9c0b4dcbdbc359386e16c014a042ee92fa9c9011c5              765 Packages.gz
- 398819d57b27cec7fb2d6d34539c6584d487776e2c9087124a1f5f5bad73a269               98 Release
+ a902a32898efe2a73cbdaf41fd7581601943c8c4808654225ca1e3acbbaf4bce             1239 Packages
+ cd168eef4128d4678700338641858f77184b33e03478f066eccc4031609b352e              765 Packages.gz
+ 8565a7aecddc929814437d1443371c884fc8f093ca3e525d44e3efbd36175f4f               98 Release
 SHA512:
- 70b3eb9b8effcd8bdcd2574b648070cef7df08e48a98f5cd4c474a94d0a4f18f42b1f8dca77900d9b85b55c8aae459bcaa4b0f4df1e3aced08fc9825c3a93622             1239 Packages
- 04ff3b7ec6f57d96d9fe1172355635808a6a6a7bd63f43c8791ef821c3cdcfc20c9054d8c0c10babe4f353714ed129f4585a2d08042bfc4a5d27219aa158af60              765 Packages.gz
- 82f8224c3fc7cd4621ca39657acc913bb1fc7fef7485d18f689b6397dfb644d6f65f634cb2eb6f70b88693c6eb294b16f946c4414fcb1d21e700ec7397988f2c               98 Release
+ 963b14d7d85fe66112fdcf44c32e8a521d59b41e8cba16b7062dbfbb13f092b0c45ba2637944d60abeab2e84fdffcbf0d4e11297ec63efb0a568c836ceefd3fa             1239 Packages
+ 211c8f76632bdede1059c39bd1bb6f49660b0ee93015d9a9091120914ccbfe913bfcbc70e6553b318298c8918976e1f9d12e456d9540f04797f3b7bbfd2db626              765 Packages.gz
+ 7c7f3433163e98b5886b7c70e7311e2f0da74b3c14c4ec7747d39b24e3e8ca48a0042841d9b304a4f37c0abe18c94163f47e39fc623fbfe9bd1f8193dbf7cfee               98 Release
